@@ -1,26 +1,26 @@
 # GitHub 行业趋势看板 AI 周报
 
-- 生成时间: 2026-11-02 04:14:39 CST
-- 观测仓库数: 674
+- 生成时间: 2026-11-09 04:14:51 CST
+- 观测仓库数: 673
 
 ## 本周摘要
-- 本周最热行业是 科技，前 10 名累计新增 18256 Star。
-- 增长最快的项目是 TauricResearch/TradingAgents，本周新增 119458 Star。
+- 本周最热行业是 科技，前 10 名累计新增 17459 Star。
+- 增长最快的项目是 earendil-works/pi，本周新增 120814 Star。
 - 本周共有 9 个近 90 天新项目进入新秀候选池，其中 5 个热度表现突出。
-- 检测到 10 个异常增长项目，说明榜单中存在明显的爆发型仓库。
+- 检测到 4 个异常增长项目，说明榜单中存在明显的爆发型仓库。
 
 ## 趋势卡片
 - 本周最热行业: 科技 (按前 10 名累计周增长计算)
-- 增长最快项目: TauricResearch/TradingAgents (周增 119458 Star)
-- 新上榜数量: 14 (统计所有榜单中的新进入项目)
-- 异常项目数: 56 (周增长明显偏离历史中枢)
+- 增长最快项目: earendil-works/pi (周增 120814 Star)
+- 新上榜数量: 9 (统计所有榜单中的新进入项目)
+- 异常项目数: 13 (周增长明显偏离历史中枢)
 - 新秀项目数: 9 (近 90 天创建且本周仍在上涨)
-- 总监控仓库数: 674 (当前周用于分析与推荐的仓库池)
+- 总监控仓库数: 673 (当前周用于分析与推荐的仓库池)
 
 ## 行业观察
 ### 教育行业榜 Top 50
 - 本周增长主要由 education / edtech 驱动，说明该行业的热门仓库更集中在这些子赛道。
-- 榜单头部主要语言是 JavaScript / Python，技术栈集中度比较明显。
+- 榜单头部主要语言是 Python / JavaScript，技术栈集中度比较明显。
 - 当前行业榜中有 1 个近 90 天新项目，适合关注新秀信号。
 ### 医学行业榜 Top 50
 - 本周增长主要由 bioinformatics / healthcare 驱动，说明该行业的热门仓库更集中在这些子赛道。
@@ -37,30 +37,28 @@
 
 ## 本周变化报告
 ### 全球总榜 Top 100
-- 新上榜: TauricResearch/TradingAgents
-- 掉榜: godotengine/godot
-- 排名变化: Graphify-Labs/graphify (87→76)、Comfy-Org/ComfyUI (76→67)、nextlevelbuilder/ui-ux-pro-max-skill (77→69)、morluto/rea (12→5)、DietrichGebert/ponytail (52→47)
+- 新上榜: earendil-works/pi
+- 掉榜: justjavac/free-programming-books-zh_CN
+- 排名变化: Graphify-Labs/graphify (76→70)、anthropics/skills (43→40)、DietrichGebert/ponytail (47→44)、CyC2018/CS-Notes (42→45)、harry0703/MoneyPrinterTurbo (80→77)
 ### 周增长榜 Top 20
-- 新上榜: TauricResearch/TradingAgents、thedotmack/claude-mem、multica-ai/andrej-karpathy-skills、Comfy-Org/ComfyUI、xiaoyang111222/cn-math-taxonomy
-- 掉榜: BitterSecurity/Decepticon、K-Dense-AI/scientific-agent-skills、harry0703/MoneyPrinterTurbo、public-apis/public-apis、earthtojake/text-to-cad
-- 排名变化: Graphify-Labs/graphify (13→6)、farion1231/cc-switch (11→17)、deepseek-ai/deepseek-harness (6→3)、mattpocock/skills (2→5)、affaan-m/ECC (4→7)
+- 新上榜: earendil-works/pi、alchaincyf/zhangxuefeng-skill、gendotnew/books、sherlock-project/sherlock、beenuar/AiSOC
+- 掉榜: TauricResearch/TradingAgents、anomalyco/opencode、Comfy-Org/ComfyUI、xiaoyang111222/cn-math-taxonomy、yt-dlp/yt-dlp
+- 排名变化: DietrichGebert/ponytail (4→12)、Graphify-Labs/graphify (6→14)、multica-ai/andrej-karpathy-skills (12→19)、obra/superpowers (8→13)、nextlevelbuilder/ui-ux-pro-max-skill (13→18)
 ### 热度评分榜 Top 25
-- 新上榜: TauricResearch/TradingAgents、DietrichGebert/ponytail、lightly-ai/lightly、Graphify-Labs/graphify、obra/superpowers
-- 掉榜: BitterSecurity/Decepticon、tensorflow/tensorflow、microsoft/vscode、ohmyzsh/ohmyzsh、Significant-Gravitas/AutoGPT
-- 排名变化: EbookFoundation/free-programming-books (8→18)、n8n-io/n8n (11→21)、freeCodeCamp/freeCodeCamp (2→11)、openclaw/openclaw (4→13)、NousResearch/hermes-agent (6→14)
+- 新上榜: earendil-works/pi、codecrafters-io/build-your-own-x、beenuar/AiSOC、sherlock-project/sherlock、anthropics/skills
+- 掉榜: TauricResearch/TradingAgents、DietrichGebert/ponytail、lightly-ai/lightly、xiaoyang111222/cn-math-taxonomy、Comfy-Org/ComfyUI
+- 排名变化: Graphify-Labs/graphify (8→16)、freeCodeCamp/freeCodeCamp (11→7)、affaan-m/ECC (4→8)、openclaw/openclaw (13→9)、NousResearch/hermes-agent (14→10)
 ### 新秀榜 Top 20
-- 新上榜: xiaoyang111222/cn-math-taxonomy、DozenTwelve/Papermorph、pacewisdomhq/TutorLoom、Simreal-AI/Test、codejunkie99/rosterroom
-- 掉榜: LosaLosSantos/aurelio-finance、AsakiriLingo/asakiri-studio
-- 排名变化: jundizhou/easy-stock (5→8)、assafkip/claudemy (3→5)
+- 新上榜: chadyi/StudyOnTV、zhuyifang/tonghuasun-codex
+- 掉榜: Simreal-AI/Test、jundizhou/easy-stock
+- 排名变化: xiaoyang111222/cn-math-taxonomy (1→3)、sitor-ai/frametell (4→6)、assafkip/claudemy (5→7)、DozenTwelve/Papermorph (3→4)、pacewisdomhq/TutorLoom (6→5)
 ### 教育行业榜 Top 50
-- 新上榜: xiaoyang111222/cn-math-taxonomy
-- 掉榜: yhzhang0128/egos-2000
-- 排名变化: oppia/oppia (30→28)、oceanbase/miniob (41→43)、virgiliojr94/book-to-skill (12→11)、carbon-app/carbon (11→12)、metagrover/ES6-for-humans (28→29)
+- 新上榜: alchaincyf/zhangxuefeng-skill、gendotnew/books
+- 掉榜: linsa-io/books、0atman/noboilerplate
+- 排名变化: xiaoyang111222/cn-math-taxonomy (36→29)、oppia/oppia (28→30)、metagrover/ES6-for-humans (29→31)、CTFd/CTFd (30→32)、pshenok/server-survival (31→33)
 ### 医学行业榜 Top 50
-- 排名变化: MrGiovanni/UNetPlusPlus (22→24)、aipoch/medical-research-skills (37→35)、galaxyproject/galaxy (42→40)、the-momentum/open-wearables (23→22)、Slicer/Slicer (24→23)
+- 排名变化: bioconda/bioconda-recipes (42→41)、nitrain/nitrain (41→42)
 ### 财经行业榜 Top 50
-- 排名变化: AI4Finance-Foundation/FinRL (22→21)、hyperledger/fabric (21→22)、simonlin1212/a-stock-data (29→28)、smartcontractkit/full-blockchain-solidity-course-py (28→29)、yeasy/blockchain_guide (50→49)
+- 排名变化: Fincept-Corporation/FinceptTerminal (9→8)、anoma/anoma (8→9)
 ### 科技行业榜 Top 50
-- 新上榜: earthtojake/text-to-cad
-- 掉榜: recommenders-team/recommenders
-- 排名变化: elder-plinius/L1B3RT4S (50→46)、huggingface/datasets (47→50)、nautechsystems/nautilus_trader (29→27)、HandsOnLLM/Hands-On-Large-Language-Models (32→30)、simstudioai/sim (30→32)
+- 排名变化: sherlock-project/sherlock (6→5)、hacksider/Deep-Live-Cam (5→6)、mukul975/Anthropic-Cybersecurity-Skills (23→22)、XingangPan/DragGAN (22→23)、nautechsystems/nautilus_trader (27→26)
